@@ -1,0 +1,28 @@
+{
+  "lastUpdate": "2026-02-02T07:21:32.804042Z",
+  "period": "today",
+  "totalCost": 14.5132,
+  "sessionCount": 1178,
+  "modelBreakdown": {
+    "claude-haiku-4-5": {
+      "cost": 0.1027,
+      "inputTokens": 1559,
+      "outputTokens": 81825
+    },
+    "claude-sonnet-4-5": {
+      "cost": 0.5755,
+      "inputTokens": 572,
+      "outputTokens": 38253
+    },
+    "claude-opus-4-5": {
+      "cost": 4.1787,
+      "inputTokens": 739,
+      "outputTokens": 55568
+    },
+    "gpt-4o": {
+      "cost": 9.6564,
+      "inputTokens": 3828702,
+      "outputTokens": 8462
+    }
+  }
+}
